@@ -12,4 +12,8 @@ Baseline accuracy is the concept on how without learning anything it is able to 
 #Document Frequency
 Number of times the text appears in a document.
 If there is more frequency of a number in a document then we should lower its influence.
+
+
 <img width="511" height="73" alt="image" src="https://github.com/user-attachments/assets/13fcc82f-e7d6-4a09-85b7-32271c44c364" />
+
+
